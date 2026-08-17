@@ -1,0 +1,6 @@
+{
+  "name": "Plexus Network Canvas",
+  "description": "A high-performance HTML5 Canvas plexus network visualizer featuring glowing nodes, dynamic distance lines, interactive physics, presets, and code export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
